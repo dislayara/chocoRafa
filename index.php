@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'j3i117.h.filess.io';
-$db   = 'Contactos_firmblood';
-$user = 'Contactos_firmblood';
-$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
+$host = 'i81pkq.h.filess.io';
+$db   = 'chocosql_slipformer';
+$user = 'chocosql_slipformer';
+$pass = 'b95c531d0be8f27b4c96663310bc8bb26334e3cc';
 
 $mensaje = '';
 $error   = '';
