@@ -1,9 +1,11 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'i81pkq.h.filess.io';
-$db   = 'chocosql_slipformer';
-$user = 'chocosql_slipformer';
-$pass = 'b95c531d0be8f27b4c96663310bc8bb26334e3cc';
+PGHOST='ep-silent-salad-b4dmh7sv-pooler.c-6.us-east-2.aws.neon.tech'
+PGDATABASE='neondb'
+PGUSER='neondb_owner'
+PGPASSWORD='npg_jWP2JSiEMQ1k'
+PGSSLMODE='require'
+PGCHANNELBINDING='require'
 
 $mensaje = '';
 $error   = '';
