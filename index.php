@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-PGHOST='ep-silent-salad-b4dmh7sv-pooler.c-6.us-east-2.aws.neon.tech'
+PGHOST='ep-delicate-cake-be4ptsti-pooler.c-9.us-east-2.aws.neon.tech'
 PGDATABASE='neondb'
 PGUSER='neondb_owner'
-PGPASSWORD='npg_jWP2JSiEMQ1k'
+PGPASSWORD='npg_UYZWXBh1c6ak'
 PGSSLMODE='require'
 PGCHANNELBINDING='require'
 
