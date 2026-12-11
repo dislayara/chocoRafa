@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LA CHOCO | Chocolatería artesanal bean to bar</title>
+  <meta name="description" content="Chocolates artesanales elaborados desde el grano de cacao: tabletas, bombones, trufas, productos personalizados y cajas de regalo.">
+  <!-- styles.css es tu archivo; choco-extras.css agrega lo que le faltaba para esta página -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="choco-extras.css">
+</head>
+<body>
+
+<!-- Iconos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tableta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></symbol>
+  <symbol id="i-bombon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M7 12 2 8v8zM17 12l5-4v8z"/></symbol>
+  <symbol id="i-trufa" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 11h.01M14 10h.01M12 15h.01M16 14h.01"/></symbol>
+  <symbol id="i-caja" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4"/><rect x="5" y="12" width="14" height="9"/><path d="M12 8v13M12 8c-2-4-6-3-5 0M12 8c2-4 6-3 5 0"/></symbol>
+  <symbol id="i-corazon" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol>
+</svg>
+
+<div class="layout">
+
+  <header class="layout_header">
+    <h1>
+      <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="LA CHOCO">
+        <circle class="logo__borde" cx="100" cy="100" r="95"/>
+        <circle class="logo__fondo" cx="100" cy="100" r="88"/>
+        <circle class="logo__rayos" cx="100" cy="100" r="40"/>
+        <rect class="logo__barra" x="65" y="40" width="70" height="55" rx="6"/>
+        <path class="logo__lineas" d="M88.3 40v55M111.7 40v55M65 58.3h70M65 76.7h70"/>
+        <path class="logo__gotas" d="M75 95v10M100 95v16M125 95v8"/>
+        <text class="logo__nombre" x="100" y="140" text-anchor="middle" textLength="130">LA CHOCO</text>
+        <text class="logo__texto" x="100" y="160" text-anchor="middle">bean to bar</text>
+        <text class="logo__texto logo__texto--chico" x="100" y="176" text-anchor="middle" textLength="70">ARTESANAL</text>
+      </svg>
+      <span>Chocolatería artesanal</span>
+    </h1>
+    <div class="header_acciones">
+      <a class="boton boton--claro" href="#cuenta">Iniciar sesión</a>
+      <a class="boton" href="#cuenta">Crear cuenta</a>
+    </div>
+  </header>
+
+  <nav class="layout_nav" aria-label="Principal">
+    <div class="navbar">
+      <ul class="navbar_list">
+        <li><a class="navbar_link" href="#inicio">Inicio</a></li>
+        <li><a class="navbar_link" href="#productos">Productos</a></li>
+        <li><a class="navbar_link" href="#proceso">Cómo lo hacemos</a></li>
+        <li><a class="navbar_link" href="#personalizados">Personalizados</a></li>
+        <li><a class="navbar_link" href="#entregas">Entregas</a></li>
+        <li><a class="navbar_link" href="#cuenta">Crear cuenta</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="layout_main">
+
+    <section class="hero" id="inicio">
+      <video class="hero_video" autoplay muted loop playsinline>
+        <source src="assets/video/chocolate.mp4" type="video/mp4">
+      </video>
+      <div class="hero_overlay"></div>
+      <div class="hero_contenido">
+        <h2>Chocolate hecho desde el cacao</h2>
+        <p>Tostamos, molemos y temperamos cada lote. Tabletas, bombones, trufas y cajas de regalo hechos a mano.</p>
+        <a class="hero_boton" href="#productos">Ver productos</a>
+      </div>
+      <div class="hero_controles">
+        <button type="button" class="hero_control" id="btn-pausa" aria-pressed="false">Pausar</button>
+        <button type="button" class="hero_control" id="btn-sonido" aria-pressed="false">Activar sonido</button>
+        <input type="range" class="hero_barra" id="barra" min="0" max="100" value="0" aria-label="Posición del video">
+      </div>
+    </section>
+
+    <section class="seccion" id="productos">
+      <h2>Nuestros productos</h2>
+      <p>Elaborados bajo el modelo bean to bar, del grano a la tableta.</p>
+      <ul class="iconos">
+        <li><svg class="icono icono--grande icono--acento" aria-hidden="true"><use href="#i-tableta"/></svg>Tabletas</li>
+        <li><svg class="icono icono--grande icono--acento" aria-hidden="true"><use href="#i-bombon"/></svg>Bombones</li>
+        <li><svg class="icono icono--grande icono--acento" aria-hidden="true"><use href="#i-trufa"/></svg>Trufas</li>
+        <li><svg class="icono icono--grande icono--acento" aria-hidden="true"><use href="#i-caja"/></svg>Cajas de regalo</li>
+        <li><svg class="icono icono--grande icono--acento" aria-hidden="true"><use href="#i-corazon"/></svg>Personalizados</li>
+      </ul>
+    </section>
+
+    <section class="seccion" id="proceso">
+      <h2>Del grano a la tableta</h2>
+      <ol class="pasos">
+        <li><strong>Selección y tostado</strong> Escogemos el cacao y lo tostamos para desarrollar su aroma.</li>
+        <li><strong>Molienda</strong> El grano se muele hasta convertirse en una pasta fina.</li>
+        <li><strong>Temperado</strong> Controlamos la temperatura para lograr brillo y textura.</li>
+        <li><strong>Moldeado y empaque</strong> Cada pieza pasa por control de calidad antes de empacarse.</li>
+      </ol>
+    </section>
+
+    <section class="seccion" id="personalizados">
+      <h2>Pedidos personalizados y corporativos</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Para ti</h3>
+          <p>Elige el tipo de chocolate, el relleno, la forma y un grabado o mensaje especial. Te indicamos la fecha estimada de entrega al confirmar.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Para empresas</h3>
+          <p>Regalos empresariales, eventos y bodas. Las empresas registradas con su RNC pueden solicitar crédito, sujeto a aprobación.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion" id="entregas">
+      <h2>Entregas y devoluciones</h2>
+      <div class="aviso">
+        <p>El envío o retiro de tu pedido corre por tu cuenta. En tu cuenta puedes consultar la fecha estimada de entrega y si fue reprogramada.</p>
+        <p>Si tu producto llega con un problema, registra un reclamo. Cuando procede una devolución, te la compensamos con una nota de crédito.</p>
+      </div>
+    </section>
+
+    <section class="seccion" id="cuenta">
+      <h2>Crea tu cuenta</h2>
+      <form action="#" method="post">
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required minlength="3" placeholder="Nombre y apellido" autocomplete="name">
+        <p class="hint hint--error">Escribe tu nombre y apellido.</p>
+        <p class="hint hint--ok">Nombre válido.</p>
+
+        <label for="cedula">Cédula</label>
+        <input id="cedula" name="cedula" type="text" required pattern="[0-9]{3}-[0-9]{7}-[0-9]" placeholder="001-1234567-8" inputmode="numeric">
+        <p class="hint hint--error">Usa el formato 001-1234567-8.</p>
+        <p class="hint hint--ok">Cédula válida.</p>
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel" required pattern="(809|829|849)-[0-9]{3}-[0-9]{4}" placeholder="809-555-0101" autocomplete="tel">
+        <p class="hint hint--error">Usa el formato 809-555-0101.</p>
+        <p class="hint hint--ok">Teléfono válido.</p>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required placeholder="nombre@correo.com" autocomplete="email">
+        <p class="hint hint--error">Escribe un correo con el formato nombre@correo.com.</p>
+        <p class="hint hint--ok">Correo válido.</p>
+
+        <button type="submit">Crear cuenta</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="layout_footer">
+    <p><strong>LA CHOCO</strong> · Chocolatería artesanal bean to bar</p>
+    <p>
+      <a href="#">Privacidad</a>
+      <a href="#">Términos y condiciones</a>
+      <a href="#">Política de devoluciones</a>
+    </p>
+  </footer>
+
+</div>
+
+<script>
+  const video = document.querySelector('.hero_video');
+  const pausa = document.getElementById('btn-pausa');
+  const sonido = document.getElementById('btn-sonido');
+  const barra = document.getElementById('barra');
+
+  pausa.addEventListener('click', () => {
+    if (video.paused) { video.play(); } else { video.pause(); }
+  });
+  video.addEventListener('play', () => { pausa.textContent = 'Pausar'; pausa.setAttribute('aria-pressed', 'false'); });
+  video.addEventListener('pause', () => { pausa.textContent = 'Reproducir'; pausa.setAttribute('aria-pressed', 'true'); });
+
+  sonido.addEventListener('click', () => {
+    video.muted = !video.muted;
+    sonido.textContent = video.muted ? 'Activar sonido' : 'Silenciar';
+    sonido.setAttribute('aria-pressed', String(!video.muted));
+  });
+
+  video.addEventListener('timeupdate', () => {
+    if (video.duration) { barra.value = (video.currentTime / video.duration) * 100; }
+  });
+  barra.addEventListener('input', () => {
+    if (video.duration) { video.currentTime = (barra.value / 100) * video.duration; }
+  });
+</script>
+
+</body>
+</html>
